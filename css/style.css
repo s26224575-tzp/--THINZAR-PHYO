@@ -1,0 +1,1716 @@
+/* Based on the free "World Tree Preservation" template from freewebsitetemplates.com - edited by Thinzar Phyo */
+/*------------------------- Fonts ---------------------------*/
+@font-face {
+	font-family: 'quattrocento_sansregular';
+	src: url('../fonts/quattrocentosans-regular-webfont.eot');
+	src: url('../fonts/quattrocentosans-regular-webfont.eot?#iefix') format('embedded-opentype'),  url('../fonts/quattrocentosans-regular-webfont.woff') format('woff'),  url('../fonts/quattrocentosans-regular-webfont.ttf') format('truetype'),  url('../fonts/quattrocentosans-regular-webfont.svg#quattrocento_sansregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'rokkittbold';
+	src: url('../fonts/rokkitt-bold-webfont.eot');
+	src: url('../fonts/rokkitt-bold-webfont.eot?#iefix') format('embedded-opentype'),  url('../fonts/rokkitt-bold-webfont.woff') format('woff'),  url('../fonts/rokkitt-bold-webfont.ttf') format('truetype'),  url('../fonts/rokkitt-bold-webfont.svg#rokkittbold') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'rokkittregular';
+	src: url('../fonts/rokkitt-regular-webfont.eot');
+	src: url('../fonts/rokkitt-regular-webfont.eot?#iefix') format('embedded-opentype'),  url('../fonts/rokkitt-regular-webfont.woff') format('woff'),  url('../fonts/rokkitt-regular-webfont.ttf') format('truetype'),  url('../fonts/rokkitt-regular-webfont.svg#rokkittregular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+/*------------------------- Layout styles ------------------------*/
+body {
+	margin:0;
+	font-family: 'quattrocento_sansregular';
+	background:none;
+}
+a {
+	outline:none;
+}
+a img {
+	border:0;
+	display:block;
+}
+p a {
+	color:#838383;
+	text-decoration:underline;
+}
+p a:hover, a:hover {
+	color:#404040!important;
+}
+/*------------------------- Header -------------------------*/
+.header {
+	background:none;
+	height:125px;
+}
+.header div {
+	margin:0 auto;
+	overflow:hidden;
+	padding:0 10px;
+	position:relative;
+	width:940px;
+}
+.header div a#logo {
+	float:left;
+	left:8px;
+	position:absolute;
+	top:44px;
+}
+.header div div {
+	float:right;
+	margin:0;
+	padding:0;
+	position:static;
+	width:475px;
+}
+.header div div > a {
+	display:block;
+	float:right;
+	margin:0 19px 0 0;
+	width:201px;
+	height:58px;
+	background:none;
+	text-indent:-99999px;
+}
+.header div div > a:hover {
+	background:none;
+}
+.header div div ul {
+	clear:both;
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:21px 0 0;
+}
+.header div div ul li:first-child {
+	margin:0;
+}
+.header div div ul li {
+	float:left;
+	margin:0 0 0 30px;
+}
+.header div div ul li a:first-child {
+	color:#fff;
+	display:inline;
+	float:none;
+	font-family:rokkittbold;
+	font-size:16px;
+	letter-spacing:.025em;
+	line-height:24px;
+	margin:0;
+	text-decoration:none;
+	text-shadow:2px 3px 2px #000;
+}
+.header div div ul li a:hover, .header div div ul li.selected a {
+	color:#fff600!important;
+}
+/*------------------------- Body ---------------------------*/
+.body .home .featured {
+	background:none;
+	height:396px;
+}
+.body .home .featured div {
+	background:none;
+	height:396px;
+	margin:0 auto;
+	width:960px;
+}
+.body .home .featured div p {
+	color:#fff;
+	font-family:rokkittregular;
+	font-size:24px;
+	line-height:30px;
+	margin:0 0 0 78px;
+	padding:32px 0 0;
+	text-shadow:0 1px 1px #000;
+}
+.body .home .featured div h2 {
+	color:#FFF;
+	font-family:rokkittbold;
+	font-size:36px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 0 78px;
+	padding:28px 0 0;
+	text-shadow:0 1px 1px #000;
+}
+.body .home .featured div h2 span {
+	color:#fff600;
+	font-size:48px;
+	line-height:30px;
+}
+.body .home .section {
+	margin:0 auto;
+	overflow:hidden;
+	padding:0 10px;
+	width:940px;
+}
+.body .home .section div:first-child {
+	float:left;
+}
+.body .home .section div:first-child div ul li {
+	border:0;
+	float:left;
+	margin:0 0 0 20px;
+	padding:0;
+	width:220px;
+}
+.body .home .section div:first-child div ul li a {
+	display:block;
+	margin:0 0 9px;
+}
+.body .home .section div:first-child div ul li h4 a {
+	color:#404040;
+	float:none;
+	font-family:inherit;
+	font-size:14px;
+	font-weight:400;
+	line-height:24px;
+	margin:0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .home .section div:first-child div ul li p {
+	color:#838383;
+	font-family:inherit;
+	font-size:14px;
+	line-height:24px;
+	margin:0;
+}
+.body .home .section div:first-child div ul li p a {
+	display:inline;
+	float:none;
+	margin:0;
+}
+.body .home .section div {
+	float:right;
+	width:460px;
+}
+.body .home .section div div:first-child a img {
+	border:1px solid #d5d5d5;
+	display:block;
+	margin:0 0 9px;
+}
+.body .home .section div div ul {
+	list-style:none;
+	margin:0;
+	padding:0;
+}
+.body .home .section div div ul li {
+	border-top:1px solid #c9c9c9;
+	overflow:hidden;
+	padding:14px 0 26px;
+}
+.body .home .section div div ul li a {
+	display:block;
+	float:left;
+	margin:0 20px 0 0;
+}
+.body .home .section div div ul li div {
+	float:right;
+	width:340px;
+}
+.body .home .section div div ul li div h4 {
+	display:inline-block;
+	margin:0;
+}
+.body .home .section div div ul li div h4 a {
+	color:#404040;
+	float:none;
+	font-family:inherit;
+	font-size:14px;
+	font-weight:400;
+	line-height:24px;
+	margin:0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .home .section div div ul li div p {
+	color:#838383;
+	float:left;
+	font-family:inherit;
+	font-size:14px;
+	line-height:24px;
+	margin:0;
+}
+.body .home .section div div ul li div p a {
+	display:inline;
+	float:none;
+	margin:0;
+}
+.body .home .section div div ul li div p a.more {
+	color:#cc6a00;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .home .section div div ul li div p a.more:hover {
+	text-decoration:underline;
+	color:#cc6a00!important;
+}
+.body .about {
+	margin:0 auto;
+	padding:41px 10px 358px;
+	width:940px;
+}
+.body .about h2 {
+	color:#404040;
+	font-family:rokkittbold;
+	font-size:20px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 15px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .about ul li {
+	float:left;
+	margin:0 0 0 10px;
+	width:227px;
+}
+.body .about ul li span {
+	color:#fff;
+	display:block;
+	font-family:rokkittbold;
+	font-size:18px;
+	height:176px;
+	line-height:24px;
+	padding:76px 0 0;
+	text-align:center;
+	text-transform:uppercase;
+}
+.body .about ul li.green span {
+	background:none;
+}
+.body .about ul li.yellow span {
+	background:none;
+}
+.body .about ul li.blue span {
+	background:none;
+}
+.body .about ul li.brown span {
+	background:none;
+}
+.body .about ul li p {
+	color:#838383;
+	font-size:14px;
+	line-height:24px;
+	margin:0 0 24px;
+}
+.body .programs {
+	margin:0 auto 217px;
+	overflow:hidden;
+	padding:41px 10px 0;
+	width:940px;
+}
+.body .programs h2 {
+	color:#404040;
+	font-family:rokkittbold;
+	font-size:20px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 19px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .programs ul {
+	float:left;
+	list-style:none;
+	margin:0 20px 0 0;
+	padding:0;
+	width:220px;
+}
+.body .programs ul li a {
+	display:block;
+}
+.body .programs ul li span {
+	background:none #cc6a00;
+	border-color:#d5d5d5;
+	border-style:none solid;
+	border-width:0 1px;
+	display:block;
+	height:59px;
+}
+.body .programs ul li span a {
+	color:#fff;
+	display:block;
+	font-family:rokkittbold;
+	font-size:18px;
+	font-weight:400;
+	line-height:58px;
+	text-align:center;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .programs ul li span a:hover, .body .programs ul li.selected span a {
+	color:#fff600!important;
+}
+.body .programs div {
+	float:left;
+	width:460px;
+}
+.body .programs div p a {
+	color:#838383;
+	text-decoration:underline;
+}
+.body .programs div.sidebar {
+	background:none #ebebeb;
+	border:1px solid #d5d5d5;
+	margin:-42px 0 0 20px;
+	padding:25px 0 7px;
+	width:218px;
+}
+.body .programs div.sidebar div ul li a {
+	color:#cc6a00;
+	font-size:14px;
+	line-height:24px;
+	text-decoration:none;
+}
+.body .programs div.sidebar div ul li a:hover {
+	color: #CC6A00!important;
+}
+.body .programs div.sidebar div.section ul {
+	margin:4px 0 0;
+	overflow:hidden;
+	width:198px;
+}
+.body .gallery {
+	margin:0 auto 271px;
+	padding:41px 10px 0;
+	width:940px;
+}
+.body .gallery div h2 {
+	color:#404040;
+	float:left;
+	font-family:rokkittbold;
+	font-size:20px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 15px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .gallery div div {
+	float:left;
+	margin:0 0 0 157px;
+	padding:3px 0 0;
+}
+.body .gallery div div span {
+	color:#404040;
+	float:left;
+	font-size:14px;
+	line-height:24px;
+	text-transform:uppercase;
+}
+.body .gallery div div ul {
+	float:left;
+	list-style:none outside none;
+	margin:0 0 0 10px;
+	overflow:hidden;
+	padding:0;
+}
+.body .gallery div div ul li {
+	color:#404040;
+	float:left;
+	margin:0;
+	min-height:0;
+	padding:0;
+	width:auto;
+}
+.body .gallery div div ul li a {
+	color:#404040;
+	font-size:14px;
+	line-height:24px;
+	padding:0 5px;
+	text-decoration:none;
+}
+.body .gallery div div ul li a:hover, .body .gallery div div ul li.selected a {
+	color:#cc6a00!important;
+}
+.body .gallery div div.paging span {
+	color:#404040;
+	float:left;
+	font-size:14px;
+	line-height:24px;
+	margin:0 10px 0 0;
+	text-transform:none;
+}
+.body .gallery div div.paging ul {
+	float:left;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+}
+.body .gallery div div.paging ul li {
+	margin:0;
+	width:auto;
+}
+.body .gallery div div.paging ul li a.prev {
+	background:none;
+	display:block;
+	text-indent:-99999px;
+}
+.body .gallery div div.paging ul li a.prev:hover {
+	background:none;
+}
+.body .gallery div div.paging ul li a.next {
+	background:none;
+	display:block;
+	text-indent:-99999px;
+}
+.body .gallery div div.paging ul li a.next:hover {
+	background:none;
+}
+.body .gallery div div.paging ul li a:hover {
+	color: #CC6A00!important;
+}
+.body .gallery ul {
+	list-style:none;
+	margin:0 0 0 -20px;
+	overflow:hidden;
+	padding:4px 0 0;
+}
+.body .gallery ul li {
+	float:left;
+	margin:0;
+	min-height:336px;
+	padding:0 0 0 20px;
+	width:220px;
+}
+.body .gallery ul li h4 {
+	margin:8px 0 0 20px;
+}
+.body .gallery ul li h4 a {
+	color:#404040;
+	font-size:14px;
+	font-weight:400;
+	line-height:24px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .gallery ul li h4 a:hover {
+	color: #CC6A00!important;
+}
+.body .gallery ul li p {
+	color:#838383;
+	font-size:14px;
+	line-height:24px;
+	margin:0;
+	padding:0 0 0 20px;
+}
+.body .gallery-details {
+	margin:0 auto 445px;
+	padding:41px 10px 0;
+	width:940px;
+}
+.body .gallery-details div:first-child h2 {
+	color:#404040;
+	float:left;
+	font-family:rokkittbold;
+	font-size:20px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 19px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .gallery-details div:first-child div.paging ul {
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+}
+.body .gallery-details div:first-child div.paging ul li:first-child a {
+	margin-left:0;
+}
+.body .gallery-details div:first-child div.paging ul li {
+	color:#404040;
+	float:left;
+	font-size:14px;
+	line-height:24px;
+}
+.body .gallery-details div:first-child div.paging ul li a {
+	background:none;
+	color:#404040;
+	display:inline;
+	float:left;
+	height:auto;
+	margin:0 10px;
+	text-decoration:none;
+	text-indent:0;
+	width:auto;
+}
+.body .gallery-details div:first-child div.paging ul li a:hover {
+	color:#cc6a00!important;
+}
+.body .gallery-details div:first-child div.paging ul li a.prev {
+	background:none;
+	display:block;
+	padding:0 0 0 20px;
+}
+.body .gallery-details div:first-child div.paging ul li a.prev:hover {
+	background:none;
+}
+.body .gallery-details div:first-child div.paging ul li a.next {
+	background:none;
+	display:block;
+	padding:0 20px 0 0;
+}
+.body .gallery-details div:first-child div.paging ul li a.next:hover {
+	background:none;
+}
+.body .gallery-details div img {
+	border:1px solid #d5d5d5;
+	float:left;
+	margin:0 20px 0 0;
+}
+.body .gallery-details div div h2 {
+	background:none;
+	color:#404040;
+	font-family:rokkittbold;
+	font-size:20px;
+	font-weight:400;
+	line-height:24px;
+	margin:4px 0 17px;
+	padding:0 0 34px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .gallery-details div div p a {
+	background:none;
+	display:inline;
+	height:auto;
+	width:auto;
+}
+.body .gallery-details div div > a {
+	background:none;
+	display:block;
+	height:41px;
+	text-indent:-99999px;
+	width:189px;
+}
+.body .gallery-details div div > a:hover {
+	filter:alpha(opacity=90);/* Needed for IE8 and old versions */
+	opacity:0.9;
+}
+.body .contact {
+	margin:0 auto;
+	overflow:hidden;
+	padding:43px 0 393px;
+	width:940px;
+}
+.body .contact div:first-child {
+	float:left;
+	margin:0 20px 0 0;
+	width:218px;
+}
+.body .contact div:first-child div ul {
+	list-style:none;
+	margin:0;
+	padding:0;
+	width:auto;
+}
+.footer div:first-child div {
+	float:left;
+	margin:0 0 0 20px;
+	padding:0 23px 0 27px;
+	width:auto;
+}
+.body .contact div p a {
+	color:#838383;
+}
+.body .contact div form {
+	background:none;
+	margin:30px 0 0;
+	padding:43px 0 0;
+	width:702px;
+}
+.body .contact div form label {
+	color:#404040;
+	float:left;
+	font-size:14px;
+	line-height:24px;
+	margin:0 20px 0 0;
+	text-transform:uppercase;
+}
+.body .contact div form label input {
+	background:none #fff;
+	border:1px solid #d5d5d5;
+	color:#838383;
+	cursor:text;
+	display:block;
+	font-family:quattrocento_sansregular;
+	font-size:12px;
+	height:auto;
+	margin:3px 0 18px;
+	padding:5px 5px 4px;
+	width:209px;
+}
+.body .contact div form label.message {
+	clear:both;
+	display:block;
+	float:none;
+}
+.body .contact div form textarea {
+	border:1px solid #d5d5d5;
+	color:#838383;
+	font-family:quattrocento_sansregular;
+	font-size:12px;
+	height:114px;
+	overflow:auto;
+	padding:5px;
+	resize:none;
+	width:449px;
+}
+.body .contact div form > input {
+	background:none;
+	border:0;
+	cursor:pointer;
+	display:block;
+	height:41px;
+	margin:2px 0 0;
+	padding:0;
+	width:190px;
+}
+.body .contact div form > input:hover {
+	filter:alpha(opacity=90);/* Needed for IE8 and old versions */
+	opacity:0.9;
+}
+.body .blog div ul {
+	list-style:none;
+	margin:0;
+	padding:0 0 59px;
+}
+.body .blog div ul li:first-child {
+	background:none;
+	margin:0;
+	padding:0;
+}
+.body .blog div ul li {
+	background:none;
+	margin:32px 0 0;
+	padding:28px 0 0;
+}
+.body .blog div ul li div h4 {
+	clear:none;
+	display:block;
+	float:left;
+	margin:0 0 4px;
+}
+.body .blog div ul li div h4 a {
+	background:none;
+	color:#404040!important;
+	float:none;
+	font-family:rokkittbold;
+	font-size:24px;
+	font-weight:400;
+	line-height:24px;
+	padding:0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .blog div ul li div h4 a:hover {
+	color:#cc6a00!important;
+	text-decoration:underline;
+}
+.body .blog div ul li a {
+	clear:both;
+	display:block;
+	float:none;
+	margin:0 0 8px;
+	padding:0;
+}
+.body .blog div > a {
+	background:none;
+	color:#404040;
+	float:right;
+	font-family:rokkittbold;
+	font-size:18px;
+	line-height:24px;
+	padding:0 12px 0 0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .blog div > a:hover {
+	color:#cc6a00!important;
+	text-decoration:none!important;
+	background:none;
+}
+.body .blog-single div div h4 {
+	background:none;
+	clear:none;
+	color:#404040;
+	display:block;
+	float:left;
+	font-family:rokkittbold;
+	font-size:24px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 4px;
+	padding:0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .blog-single div a {
+	clear:both;
+	display:block;
+	margin:0 0 8px;
+	padding:0;
+}
+.body .blog-single div img {
+	border:1px solid #D5D5D5;
+	color:#404040;
+	display:block;
+	float:right;
+	font-family:rokkittbold;
+	font-size:18px;
+	line-height:24px;
+	margin:0 0 8px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .blog-single div div.section {
+	background:none;
+	float:none;
+	margin:32px 0 40px;
+	overflow:hidden;
+	padding:37px 0 0;
+	width:auto;
+}
+.body .blog-single div div.section span {
+	background:none repeat scroll 0 0 transparent;
+	color:#404040;
+	display:block;
+	float:none;
+	font-family:rokkittbold;
+	font-size:24px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 9px;
+	padding:0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .blog-single div div.section a {
+	display:block;
+	float:left;
+	height:48px;
+	margin:3px 20px 0 0;
+	width:61px;
+}
+.body .blog-single div div.section a img {
+	border:0;
+}
+.body .blog-single div div.section div {
+	padding:0;
+}
+.body .blog-single div div.section div span {
+	color:#939393;
+	font-family:inherit;
+	font-size:14px;
+	line-height:24px;
+	margin:0;
+	text-transform:none;
+}
+.body .blog-single div div.section div span a {
+	color:#404040;
+	display:inline;
+	float:none;
+	margin:0;
+	padding:0;
+	text-transform:uppercase;
+}
+.body .blog-single div div.section div p a {
+	color:#838383;
+	display:inline;
+	float:none;
+	margin:0;
+	padding:0;
+	text-decoration:underline;
+}
+.body .blog-single div div.section div > a {
+	color:#CC6A00;
+	float:right;
+	height:auto;
+	margin:10px 0 0;
+	padding:0;
+	text-decoration:none;
+	width:auto;
+}
+.body .blog-single div div.section div > a:hover {
+	color:#CC6A00!important;
+	text-decoration:underline!important;
+}
+.body .blog-single div form {
+	background:none;
+	overflow:hidden;
+	padding:39px 0 0;
+}
+.body .blog-single div form span {
+	background:none;
+	color:#404040;
+	display:block;
+	font-family:rokkittbold;
+	font-size:24px;
+	font-weight:400;
+	height:auto;
+	line-height:24px;
+	margin:0 0 27px;
+	padding:0;
+	text-align:left;
+	text-decoration:none;
+	text-transform:uppercase;
+	width:auto;
+}
+.body .blog-single div form div:first-child {
+	clear:both;
+	float:left;
+	margin:0 20px 0 0;
+	padding:0;
+	width:auto;
+}
+.body .blog-single div form div:first-child label {
+	clear:both;
+	color:#404040;
+	font-size:14px;
+	line-height:24px;
+	margin:0;
+	text-transform:uppercase;
+}
+.body .blog-single div form div:first-child label input {
+	background:none repeat scroll 0 0 #FFF;
+	border:1px solid #D5D5D5;
+	color:#838383;
+	cursor:text;
+	display:block;
+	float:none;
+	font-family:quattrocento_sansregular;
+	font-size:12px;
+	height:auto;
+	margin:3px 0 18px;
+	padding:5px 5px 4px;
+	width:209px;
+}
+.body .blog-single div form div {
+	float:left;
+	padding:53px 0 0;
+	width:459px;
+}
+.body .blog-single div form div label {
+	color:#404040;
+	display:block;
+	font-size:14px;
+	line-height:24px;
+	text-transform:uppercase;
+}
+.body .blog-single div form div textarea {
+	border:1px solid #D5D5D5;
+	color:#838383;
+	font-family:quattrocento_sansregular;
+	font-size:12px;
+	height:114px;
+	margin:0 0 5px;
+	overflow:auto;
+	padding:5px;
+	resize:none;
+	width:447px;
+}
+.body .blog-single div form div > input {
+	background:none;
+	border:0;
+	cursor:pointer;
+	height:42px;
+	width:190px;
+}
+.body .blog-single div form div > input:hover {
+	filter:alpha(opacity=90);/* Needed for IE8 and old versions */
+	opacity:0.9;
+}
+.body .blog-single div.sidebar div {
+	background:none;
+	border-top:1px solid #fff;
+	padding:13px 20px 10px;
+	width:178px;
+}
+.body .blog-single div.sidebar div h4 {
+	color:#404040;
+	float:none;
+	font-size:14px;
+	font-weight:400;
+	line-height:24px;
+	margin:0;
+	text-transform:uppercase;
+	font-family:inherit;
+}
+.body .blog-single div.sidebar div.section ul li a {
+	display:block;
+	height:auto;
+	padding:0 10px 10px 0;
+	width:auto;
+}
+.body .donate {
+	margin:0 auto;
+	overflow:hidden;
+	padding:43px 0 483px;
+	width:940px;
+}
+.body .donate div:first-child {
+	float:left;
+	margin:0 20px 0 0;
+	width:218px;
+}
+.body .donate div:first-child div ul {
+	background:none;
+	list-style:none;
+	margin:0;
+	padding:0;
+	width:auto;
+}
+.body .donate div ul {
+	background:none;
+	list-style:none outside none;
+	margin:28px 0 0;
+	overflow:hidden;
+	padding:27px 0 0;
+}
+.body .donate div ul li {
+	float:left;
+	margin:0 0 0 45px;
+}
+.body .home .section div:first-child div:first-child, .body .home .section div div:first-child {
+	background:none;
+	margin:0 0 32px;
+	padding:0 0 34px;
+}
+.body .home .section div:first-child div h3, .body .home .section div div h3 {
+	display:block;
+	margin:0 0 14px;
+}
+.body .home .section div:first-child div h3 a, .body .home .section div div h3 a {
+	color:#404040;
+	font-family:rokkittbold;
+	font-size:20px;
+	font-weight:400;
+	line-height:24px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .home .section div:first-child div ul, .body .about ul, .body .blog div.sidebar div ul, .body .blog-single div.sidebar div ul {
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+}
+.body .home .section div:first-child div ul li:first-child, .body .home .section div:first-child div ul li h4, .body .about ul li:first-child, .body .gallery ul li:first-child, .body .donate div ul li:first-child {
+	margin:0;
+}
+.body .home .section div:first-child div ul li a img, .body .home .section div div ul li a img, .body .programs div img, .body .blog div ul li a img, .body .blog-single div.sidebar div.section ul li a img {
+	border:1px solid #D5D5D5;
+}
+.body .home .section div:first-child div ul li a img:hover, .body .home .section div div:first-child a img:hover, .body .home .section div div ul li a img:hover, .body .programs ul li a img:hover, .body .gallery ul li a img:hover, .body .blog div ul li a img:hover, .body .blog-single div.sidebar div.section ul li a img:hover {
+	filter:alpha(opacity=80);/* Needed for IE8 and old versions */
+	opacity:0.8;
+}
+.body .home .section div div:first-child p, .body .blog div ul li p, .body .blog-single div p {
+	color:#838383;
+	font-size:14px;
+	line-height:24px;
+	margin:0;
+}
+.body .home .section div div ul li:first-child, .body .programs div.sidebar div:first-child, .body .blog div.sidebar div:first-child, .body .blog-single div.sidebar div:first-child {
+	border-top:0;
+	padding-top:0;
+}
+.body .programs ul li a img, .body .gallery ul li a img {
+	border:1px solid #d5d5d5;
+}
+.body .programs div p, .body .contact div p, .body .donate div p {
+	color:#838383;
+	font-size:14px;
+	line-height:24px;
+}
+.body .programs div.sidebar div, .body .blog div.sidebar div {
+	border-top:1px solid #fff;
+	padding:13px 20px 10px;
+	width:178px;
+}
+.body .programs div.sidebar div h4, .body .blog div.sidebar div h4 {
+	color:#404040;
+	font-size:14px;
+	font-weight:400;
+	line-height:24px;
+	margin:0;
+	text-transform:uppercase;
+}
+.body .programs div.sidebar div ul li a:hover, .body .blog div ul li div span a:hover, .body .blog div ul li a:hover, .body .blog div a:hover, .body .blog div.sidebar div ul li a:hover, .body .blog-single div div span a:hover, .body .blog-single div a:hover, .body .blog-single div div.section div a:hover, .body .blog-single div.sidebar div ul li a:hover {
+	text-decoration:underline;
+}
+.body .programs div.sidebar div.section ul li, .body .blog div.sidebar div.section ul li, .body .blog-single div.sidebar div.section ul li {
+	float:left;
+	width:97px;
+}
+.body .programs div.sidebar div.section ul li a, .body .blog div.sidebar div.section ul li a {
+	display:block;
+	padding:0 10px 10px 0;
+}
+.body .gallery div, .body .gallery-details div:first-child, .body .gallery-details div {
+	overflow:hidden;
+}
+.body .gallery div div.paging, .body .gallery-details div:first-child div.paging {
+	float:right;
+}
+.body .gallery-details div div p, .body .contact div:first-child div p, .body .donate div:first-child div p {
+	color:#838383;
+	font-size:14px;
+	line-height:24px;
+	margin:0 0 24px;
+}
+.body .contact div:first-child h2, .body .contact div h2, .body .donate div:first-child h2, .body .donate div h2 {
+	color:#404040;
+	float:none;
+	font-family:rokkittbold;
+	font-size:20px;
+	font-weight:400;
+	line-height:24px;
+	margin:0 0 27px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.body .contact div:first-child div, .body .donate div:first-child div {
+	background:none #ebebeb;
+	border:1px solid #d5d5d5;
+	float:none;
+	padding:24px 15px 21px;
+	width:auto;
+}
+.body .contact div:first-child div h4, .body .donate div:first-child div h4 {
+	color:#404040;
+	font-size:14px;
+	font-weight:400;
+	line-height:24px;
+	margin:0;
+	text-transform:uppercase;
+}
+.body .contact div:first-child div ul li, .body .donate div:first-child div ul li {
+	color:#838383;
+	float:none;
+	font-family:inherit;
+	font-size:13px;
+	line-height:24px;
+	margin:0;
+	padding:0 0 0 20px;
+}
+.body .contact div:first-child div ul li.phone-num, .body .donate div:first-child div ul li.phone-num {
+	background:none;
+	margin:0 0 24px;
+}
+.body .contact div:first-child div ul li.email, .body .donate div:first-child div ul li.email {
+	background:none;
+	margin:0 0 24px;
+}
+.body .contact div:first-child div ul li.email a, .body .donate div:first-child div ul li.email a {
+	color:#cc6a00;
+	font-size:13px;
+	text-decoration:none;
+}
+.body .contact div:first-child div ul li.email a:hover, .body .donate div:first-child div ul li.email a:hover {
+	color:#cc6a00!important;
+	text-decoration:underline;
+}
+.body .contact div:first-child div ul li.address, .body .donate div:first-child div ul li.address {
+	background:none;
+}
+.body .contact div, .body .donate div {
+	float:right;
+	width:702px;
+}
+.body .blog, .body .blog-single {
+	margin:0 auto;
+	overflow:hidden;
+	padding:50px 10px 30px;
+	width:940px;
+}
+.body .blog div, .body .blog-single div {
+	float:left;
+	width:700px;
+}
+.body .blog div ul li span, .body .blog-single div span {
+	background:none;
+	color:#F2F2F2;
+	float:left;
+	font-family:rokkittbold;
+	font-size:18px;
+	height:50px;
+	line-height:16px;
+	margin:0 20px 0 0;
+	padding:15px 0 0 34px;
+	text-align:center;
+	width:43px;
+}
+.body .blog div ul li div, .body .blog-single div div {
+	padding:14px 0 15px;
+	width:601px;
+}
+.body .blog div ul li div span, .body .blog-single div div span {
+	background:none repeat scroll 0 0 transparent;
+	clear:both;
+	color:#838383;
+	float:left;
+	font-family:inherit;
+	font-size:14px;
+	height:auto;
+	line-height:24px;
+	margin:0;
+	padding:0;
+	text-align:left;
+	width:auto;
+}
+.body .blog div ul li div span a, .body .blog-single div div span a {
+	background:none;
+	clear:none;
+	color:#cc6a00;
+	display:inline;
+	float:none;
+	font-family:inherit;
+	font-size:inherit;
+	font-weight:400;
+	padding:0;
+	text-decoration:none;
+	text-transform:none;
+}
+.body .blog div ul li div span a:hover, .body .blog-single div div span a:hover,.body .blog div ul li div a, .body .blog-single div div span.comment:hover {
+	color:#cc6a00!important;
+}
+.body .blog div ul li div a, .body .blog-single div div span.comment {
+	background:none;
+	clear:none;
+	color:#cc6a00;
+	float:right;
+	font-family:inherit;
+	font-size:14px;
+	font-weight:400;
+	margin:0;
+	text-decoration:none;
+	text-transform:none;
+}
+.body .blog div ul li div a:hover {
+	text-decoration:underline!important;
+	background:none;
+}
+.body .blog div ul li p a, .body .blog-single div p a {
+	background:none;
+	clear:none;
+	color:#838383;
+	display:inline;
+	float:none;
+	font-family:inherit;
+	font-size:14px;
+	font-weight:400;
+	padding:0;
+	text-decoration:underline;
+	text-transform:none;
+}
+.body .blog div.sidebar, .body .blog-single div.sidebar {
+	background:none #ebebeb;
+	border:1px solid #d5d5d5;
+	margin:-8px 0 0 20px;
+	padding:25px 0 7px;
+	width:218px;
+}
+.body .blog div.sidebar div ul li, .body .blog-single div.sidebar div ul li {
+	background:none;
+	float:none;
+	margin:0;
+	padding:0;
+}
+.body .blog div.sidebar div ul li a, .body .blog-single div.sidebar div ul li a {
+	background:none;
+	color:#cc6a00;
+	float:none;
+	font-family:inherit;
+	font-size:14px;
+	font-weight:400;
+	line-height:24px;
+	margin:0;
+	padding:0;
+	text-decoration:none;
+	text-transform:none;
+}
+.body .blog div.sidebar div ul li a:hover, .body .blog-single div.sidebar div ul li a:hover {
+	color:#cc6a00!important;
+}
+.body .blog div.sidebar div.section ul, .body .blog-single div.sidebar div.section ul {
+	margin:4px 0 0;
+	overflow:hidden;
+	padding:0;
+	width:198px;
+}
+/*------------------------- Footer -------------------------*/
+.footer {
+	background:none;
+	height:250px;
+	padding:38px 0 3px;
+}
+.footer div:first-child {
+	margin-top:0;
+	overflow:hidden;
+}
+.footer div:first-child div:first-child {
+	margin:0;
+	padding:0 23px;
+}
+.footer div:first-child div:first-child ul {
+	list-style:none;
+	margin:0;
+	padding:0;
+	width:auto;
+}
+.footer div:first-child div:first-child ul li {
+	color:#838383;
+	float:none;
+	font-family:inherit;
+	font-size:13px;
+	line-height:24px;
+	margin:0;
+	padding:0 0 0 20px;
+}
+.footer div:first-child div:first-child ul li.phone-num {
+	background:none;
+	margin:0 0 24px;
+}
+.footer div:first-child div:first-child ul li.email {
+	background:none;
+	margin:0 0 24px;
+}
+.footer div:first-child div:first-child ul li.email a {
+	text-transform:none;
+	 color: #CC6A00;
+}
+.footer div:first-child div:first-child ul li.email a:hover {
+	text-decoration:underline;
+	 color: #CC6A00!important;
+}
+.footer div:first-child div:first-child ul li.address {
+	background:none;
+}
+.footer div:first-child div {
+	float:left;
+	margin:0 0 0 20px;
+	padding:0 23px 0 27px;
+	width:auto;
+}
+.footer div:first-child div ul {
+	list-style:none;
+	margin:0;
+	padding:0;
+	width:400px;
+}
+.footer div:first-child div ul li {
+	margin:28px 0 0;
+}
+.footer div:first-child div ul li p {
+	color:#838383;
+	float:none;
+	font-family:inherit;
+	font-size:13px;
+	line-height:24px;
+	margin:0;
+	text-transform:none;
+}
+.footer div:first-child div ul li p a {
+	color:#838383;
+	display:inline;
+	font-size:13px;
+	line-height:24px;
+	text-decoration:underline;
+	text-transform:none;
+}
+.footer div:first-child div ul li span a {
+	color:#cc6a00;
+	display:inline;
+	font-size:13px;
+	text-transform:none;
+}
+.footer div:first-child div ul li span a:hover {
+	text-decoration:underline;
+	color:#cc6a00!important;
+}
+.footer div:first-child div.connect {
+	float:right;
+	margin:0;
+	padding:0 20px 0 0;
+}
+.footer div:first-child div.connect h4 {
+	margin:0 0 5px;
+}
+.footer div:first-child div.connect a {
+	color:#838383;
+	display:block;
+	font-family:inherit;
+	font-size:13px;
+	font-weight:400;
+	height:13px;
+	line-height:14px;
+	padding:0 0 0 20px;
+	text-decoration:none;
+}
+.footer div:first-child div.connect a:hover {
+	color:#838383!important;
+}
+.footer div:first-child div.connect a#facebook {
+	background:none;
+	margin:0 0 11px;
+}
+.footer div:first-child div.connect a#facebook:hover {
+	background:none;
+}
+.footer div:first-child div.connect a#twitter {
+	background:none;
+	margin:0 0 11px;
+}
+.footer div:first-child div.connect a#twitter:hover {
+	background:none;
+}
+.footer div:first-child div.connect a#googleplus {
+	background:none;
+}
+.footer div:first-child div.connect a#googleplus:hover {
+	background:none;
+}
+.footer div:first-child div.connect form {
+	margin:30px 0 0;
+	overflow:hidden;
+}
+.footer div:first-child div.connect form input {
+	background:none;
+	border:0;
+	color:#838383;
+	cursor:auto;
+	float:left;
+	height:20px;
+	line-height:22px;
+	padding:3px 5px;
+	width:145px;
+}
+.footer div:first-child div.connect form input#submit {
+	background:none;
+	cursor:pointer;
+	height:26px;
+	padding:0;
+	width:25px;
+}
+.footer div:first-child div.connect form input#submit:hover {
+	background:none;
+}
+.footer div {
+	margin:27px auto 0;
+	overflow:hidden;
+	padding:0 10px;
+	width:940px;
+}
+.footer div ul {
+	float:left;
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+}
+.footer div ul li {
+	float:left;
+	margin:0 0 0 31px;
+}
+.footer div ul li a {
+	color:#838383;
+	display:block;
+	font-size:11px;
+	font-weight:400;
+	line-height:24px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+.footer div ul li a:hover {
+	color: #CC6A00!important;
+}
+.footer div p {
+	color:#838383;
+	float:right;
+	font-size:11px;
+	line-height:24px;
+	margin:0;
+	text-transform:uppercase;
+}
+.footer div:first-child div:first-child h4, .footer div:first-child div h4 {
+	color:#404040;
+	float:none;
+	font-family:inherit;
+	font-size:13px;
+	font-weight:400;
+	line-height:24px;
+	margin:0;
+	text-transform:uppercase;
+}
+.footer div:first-child div ul li:first-child, .footer div ul li:first-child {
+	margin:0;
+}
+/* ================================================================
+   MY CSS CHANGES (Thinzar Phyo, 26224575)
+   Everything below this line is new CSS that I wrote myself.
+   ================================================================ */
+
+/* 1. New colour theme: soft paper background instead of the old texture */
+body {
+	background:#f4f1ea;
+}
+
+/* 2. Header: deep forest-green gradient (replaces the old header image) */
+.header {
+	background:linear-gradient(135deg, #1f3d2b 0%, #2f5d3a 60%, #4c7a3f 100%);
+	border-bottom:4px solid #e0b04f;
+}
+/* text logo instead of the old picture logo */
+.header div a#logo {
+	color:#fff;
+	font-family:rokkittbold;
+	font-size:30px;
+	line-height:34px;
+	text-decoration:none;
+	text-shadow:2px 2px 3px rgba(0,0,0,.5);
+	top:30px;
+}
+.header div a#logo span {
+	display:block;
+	color:#e0b04f;
+	font-family:quattrocento_sansregular;
+	font-size:13px;
+	letter-spacing:.15em;
+	line-height:20px;
+	text-transform:uppercase;
+}
+/* the old "donate" picture button becomes a rounded text button */
+.header div div > a, .header div div > a:hover {
+	background:#e0b04f;
+	border-radius:30px;
+	color:#1f3d2b;
+	font-family:rokkittbold;
+	font-size:17px;
+	height:auto;
+	line-height:40px;
+	margin:14px 19px 0 0;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	width:190px;
+	box-shadow:0 3px 0 #b8862c;
+}
+.header div div > a:hover {
+	background:#f3c867;
+}
+.header div div ul li.selected a, .header div div ul li a:hover {
+	color:#e0b04f!important;
+}
+
+/* 3. Hero banner uses my own photo with a dark fade so the text is readable */
+.body .home .featured {
+	background:#1f3d2b;
+}
+.body .home .featured div {
+	background:linear-gradient(90deg, rgba(20,35,25,.75) 0%, rgba(20,35,25,.25) 55%, rgba(0,0,0,0) 100%), url(../images/hero.jpg) no-repeat center;
+}
+.body .home .featured div h2 span {
+	color:#e0b04f;
+}
+
+/* 4. Photos get rounded corners, a shadow and zoom on hover */
+.body img {
+	border-radius:10px;
+	box-shadow:0 4px 10px rgba(0,0,0,.18);
+	transition:transform .3s ease, box-shadow .3s ease;
+}
+.body a img:hover, .body .gallery ul li a img:hover {
+	transform:scale(1.04);
+	box-shadow:0 8px 20px rgba(0,0,0,.3);
+	opacity:1!important;
+}
+.body .home .section div:first-child div:first-child, .body .home .section div div:first-child {
+	border-bottom:2px dashed #b9c9a8;
+}
+.body .home .section div div h3 a, .body .home .section div:first-child div h3 a {
+	color:#2f5d3a;
+}
+
+/* 5. About page: CSS circles instead of the old circle pictures */
+.body .about ul li span {
+	border-radius:50%;
+	width:200px;
+	height:124px;
+	padding:76px 0 0;
+	margin:0 auto 20px;
+}
+.body .about ul li.green span { background:#4c7a3f; }
+.body .about ul li.yellow span { background:#e0b04f; }
+.body .about ul li.blue span { background:#4f8fa8; }
+.body .about ul li.brown span { background:#8a5a3b; }
+.body .about { padding-bottom:80px; overflow:hidden; }
+
+/* 6. Gallery: cards with a white frame */
+.body .gallery { margin-bottom:80px; overflow:hidden; }
+.body .gallery ul li { min-height:330px; }
+.body .gallery ul li h4 a:hover { color:#2f5d3a!important; }
+
+/* 7. Contact page button */
+.body .contact { padding-bottom:80px; }
+.body .contact div form > input {
+	background:#2f5d3a;
+	border-radius:30px;
+	color:#fff;
+	font-family:rokkittbold;
+	font-size:17px;
+}
+
+/* 8. Footer: dark green with light text */
+.footer {
+	background:#1f3d2b;
+	height:auto;
+	padding:30px 0 20px;
+}
+.footer div:first-child div:first-child h4, .footer div:first-child div h4 {
+	color:#e0b04f;
+	font-size:15px;
+}
+.footer div:first-child div:first-child ul li, .footer div:first-child div ul li p,
+.footer div ul li a, .footer div p {
+	color:#d8e2d0;
+}
+.footer div ul li a:hover { color:#e0b04f!important; }
+.footer .student {
+	color:#fff!important;
+	font-size:13px!important;
+	font-weight:bold;
+}
+
+/* ---------- index page only: my new boxes ---------- */
+.mine {
+	margin:30px auto;
+	width:940px;
+	overflow:hidden;
+}
+.template-link {
+	background:#fff8e6;
+	border:3px solid #e0b04f;
+	border-radius:12px;
+	color:#404040;
+	font-size:16px;
+	margin:25px auto 0;
+	padding:14px 20px;
+	text-align:center;
+	width:896px;
+}
+.template-link a {
+	color:#2f5d3a;
+	font-weight:bold;
+}
+.box {
+	background:#fff;
+	border-radius:14px;
+	box-shadow:0 6px 18px rgba(0,0,0,.12);
+	float:left;
+	margin:0 20px 0 0;
+	padding:22px 24px;
+	width:412px;
+}
+.box:last-child { margin-right:0; }
+.box h3 {
+	color:#2f5d3a;
+	font-family:rokkittbold;
+	font-size:22px;
+	font-weight:400;
+	margin:0 0 4px;
+}
+.box .tag {
+	background:#e0b04f;
+	border-radius:20px;
+	color:#1f3d2b;
+	display:inline-block;
+	font-size:11px;
+	font-weight:bold;
+	letter-spacing:.08em;
+	margin:0 0 10px;
+	padding:3px 10px;
+	text-transform:uppercase;
+}
+.box p, .box li, .box label {
+	color:#555;
+	font-size:14px;
+	line-height:22px;
+}
+.box label { display:block; margin:8px 0 2px; font-weight:bold; }
+.box input[type=text], .box input[type=number], .box select {
+	border:2px solid #b9c9a8;
+	border-radius:8px;
+	box-sizing:border-box;
+	font-size:14px;
+	padding:7px 9px;
+	width:100%;
+}
+.box input:focus, .box select:focus {
+	border-color:#2f5d3a;
+	outline:none;
+}
+.box button {
+	background:#2f5d3a;
+	border:0;
+	border-radius:30px;
+	color:#fff;
+	cursor:pointer;
+	font-family:rokkittbold;
+	font-size:17px;
+	margin:14px 0 0;
+	padding:10px 26px;
+	transition:background .2s;
+}
+.box button:hover { background:#4c7a3f; }
+#planResult {
+	background:#eef4e8;
+	border-left:5px solid #4c7a3f;
+	border-radius:8px;
+	display:none;
+	margin:16px 0 0;
+	overflow:hidden;
+	padding:12px;
+}
+#planResult img {
+	float:left;
+	height:95px;
+	margin:0 12px 4px 0;
+	width:98px;
+}
+#planResult p { margin:0 0 6px; }
+.css-demo code {
+	background:#f4f1ea;
+	border-radius:4px;
+	color:#8a5a3b;
+	font-size:12px;
+	padding:1px 4px;
+}
+.css-demo ul { margin:6px 0 0; padding:0 0 0 18px; }
+.css-demo .demo-photo {
+	display:block;
+	height:110px;
+	margin:12px 0 0;
+	object-fit:cover;
+	width:100%;
+}
+.footer div:first-child div.connect p.student {
+	float:none;
+	line-height:22px;
+	margin:0;
+	text-transform:none;
+}
+.body .home .section { padding-bottom:40px; }
+.body .contact div:first-child div img {
+	width:100%;
+	height:auto;
+	margin-top:10px;
+}
