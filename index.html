@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<!-- Personal website by Thinzar Phyo (26224575), built from the free "World Tree Preservation" template -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Peaceful Paths - My Travel & Nature Exploration Website</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<script>
+		// (a) Welcome pop-up: only on this top page
+		window.onload = function () {
+			alert("Welcome to Peaceful Paths! \n\nThis is my personal travel & nature exploration website. Take a slow walk through my favourite quiet places in and around Tokyo.");
+		};
+
+		// (c) My own JavaScript function: plans a walk from the visitor's input
+		function planMyWalk() {
+			var name = document.getElementById("visitorName").value.trim();
+			var mood = document.getElementById("mood").value;
+			var hours = Number(document.getElementById("hours").value);
+			var result = document.getElementById("planResult");
+
+			if (name === "") {
+				name = "traveller";
+			}
+			if (!hours || hours < 1) {
+				alert("Please enter at least 1 hour for your walk.");
+				return;
+			}
+
+			var spots = {
+				calm:    { place: "the hidden forest pond",       img: "images/forest-pond-thumb.jpg",   tip: "sit on the stones and watch the leaves float on the water" },
+				garden:  { place: "the teahouse on the lake",     img: "images/teahouse-lake-thumb.jpg", tip: "walk all the way around the pond and look for the stone lantern" },
+				history: { place: "the red-brick clock tower",    img: "images/clock-tower-thumb.jpg",   tip: "come in the late afternoon when the sun turns the bricks gold" },
+				ocean:   { place: "the rocky shore path",         img: "images/rocky-shore-thumb.jpg",   tip: "follow the shady steps down and explore the flat rocks at low tide" },
+				green:   { place: "the stone and pine garden",    img: "images/stone-garden-thumb.jpg",  tip: "look closely at the twisted pine trees above the rocks" }
+			};
+			var spot = spots[mood];
+
+			// about 4 km of slow walking per hour, minus 30 minutes of rest for photos
+			var km = Math.max(1, Math.round((hours - 0.5) * 4));
+			var photos = hours * 15;
+			var level;
+			if (hours <= 2) {
+				level = "a short and relaxing visit";
+			} else if (hours <= 5) {
+				level = "a half-day adventure";
+			} else {
+				level = "a full day out - bring water and snacks!";
+			}
+
+			result.innerHTML =
+				'<img src="' + spot.img + '" alt="' + spot.place + '">' +
+				'<p><b>Hi ' + name + '!</b> Your best spot today is <b>' + spot.place + '</b>.</p>' +
+				'<p>With ' + hours + ' hour(s) you can walk about <b>' + km + ' km</b> - ' + level + '</p>' +
+				'<p>My tip: ' + spot.tip + '. You will probably take around ' + photos + ' photos!</p>';
+			result.style.display = "block";
+		}
+	</script>
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="index.html" id="logo">Peaceful Paths<span>travel &amp; nature notes</span></a>
+			<div>
+				<a href="gallery.html">See My Photos</a>
+				<ul>
+					<li class="selected">
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="about.html">About Me</a>
+					</li>
+					<li>
+						<a href="gallery.html">Gallery</a>
+					</li>
+					<li>
+						<a href="contact.html">Contact</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="body">
+		<div class="home">
+			<div class="featured">
+				<div>
+					<p>
+						Slow Down. <br> Look Around. <br> Breathe A Little.
+					</p>
+					<h2>Ponds. Gardens. <br><br> Old Brick Towers. <br><br> <span>Peaceful Paths.</span></h2>
+				</div>
+			</div>
+			<p class="template-link">
+				&#127807; This website was made from a free template. See the original here:
+				<a href="https://freewebsitetemplates.com/preview/treepreservation/index.html" target="_blank">Original "World Tree Preservation" template</a>
+			</p>
+			<div class="mine">
+				<div class="box">
+					<span class="tag">My new JavaScript function</span>
+					<h3>Plan Your Peaceful Walk</h3>
+					<p>Tell me your name, your mood and how much time you have. My function <code>planMyWalk()</code> picks a spot from my photos and plans your walk.</p>
+					<label for="visitorName">Your name</label>
+					<input type="text" id="visitorName" placeholder="e.g. Aiko">
+					<label for="mood">What kind of day do you want?</label>
+					<select id="mood">
+						<option value="calm">Quiet and calm, by the water</option>
+						<option value="garden">A traditional Japanese garden</option>
+						<option value="history">Old buildings and history</option>
+						<option value="ocean">Sea breeze and rocks</option>
+						<option value="green">Green plants and stones</option>
+					</select>
+					<label for="hours">How many hours do you have?</label>
+					<input type="number" id="hours" min="1" max="12" value="3">
+					<button onclick="planMyWalk()">Plan my walk</button>
+					<div id="planResult"></div>
+				</div>
+				<div class="box css-demo">
+					<span class="tag">My CSS changes</span>
+					<h3>What I Changed With CSS</h3>
+					<p>The original template was lime green with picture buttons. I rewrote the look:</p>
+					<ul>
+						<li>New forest-green <code>linear-gradient</code> header with a gold border</li>
+						<li>Text logo and a rounded gold button made with <code>border-radius</code></li>
+						<li>My own hero photo with a dark fade on top</li>
+						<li>Photos with rounded corners, <code>box-shadow</code> and a zoom on hover (<code>transform: scale</code>)</li>
+						<li>Dark green footer, CSS circles on the About page, and these white boxes</li>
+					</ul>
+					<p><b>Try it:</b> move your mouse over this photo &#8595;</p>
+					<img class="demo-photo" src="images/forest-pond-wide.jpg" alt="Forest pond in autumn">
+				</div>
+			</div>
+			<div class="section">
+				<div>
+					<div>
+						<a href="gallery.html"><img src="images/forest-pond-wide.jpg" alt="Forest pond with autumn trees"></a>
+						<p>
+							My favourite places are the quiet ones: a pond hidden between old trees, where the only sound is the wind and the first red leaves of autumn floating on the water.
+						</p>
+					</div>
+					<div>
+						<h3><a href="gallery.html">Peaceful Nature</a></h3>
+						<ul>
+							<li>
+								<a href="gallery.html"><img src="images/teahouse-lake-small.jpg" alt="Teahouse on a garden lake"></a>
+								<h4><a href="gallery.html">Teahouse on the Lake</a></h4>
+								<p>
+									A wooden teahouse and a stone lantern under a stormy summer sky.
+								</p>
+							</li>
+							<li>
+								<a href="gallery.html"><img src="images/stone-garden-small.jpg" alt="Stone garden with pine trees"></a>
+								<h4><a href="gallery.html">Stone &amp; Pine Garden</a></h4>
+								<p>
+									Big rocks, twisted pines and a green pond in the middle of the city.
+								</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div>
+					<div>
+						<a href="gallery.html"><img src="images/clock-tower-wide.jpg" alt="Red-brick clock tower"></a>
+						<p>
+							Not every peaceful walk is in the forest. Old campuses and city landmarks have their own calm, especially when the evening sun hits the bricks.
+						</p>
+					</div>
+					<div>
+						<h3><a href="gallery.html">Campus &amp; City Landmarks</a></h3>
+						<ul>
+							<li>
+								<a href="gallery.html"><img src="images/clock-tower-thumb.jpg" alt="Clock tower"></a>
+								<div>
+									<h4><a href="gallery.html">The Red-Brick Clock Tower</a></h4>
+									<p>
+										A tall brick tower with two clocks, framed by autumn branches and a clear blue sky. Students sit on the stone walls below... <a href="gallery.html" class="more">See photo</a>
+									</p>
+								</div>
+							</li>
+							<li>
+								<a href="gallery.html"><img src="images/rocky-shore-thumb.jpg" alt="Rocky shore"></a>
+								<div>
+									<h4><a href="gallery.html">Steps Down to the Sea</a></h4>
+									<p>
+										A shady path through the trees opens up to flat layered rocks and a wide grey sea. A perfect end to a long walk... <a href="gallery.html" class="more">See photo</a>
+									</p>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="footer">
+		<div>
+			<div>
+				<h4>About this website</h4>
+				<ul>
+					<li>
+						My personal travel &amp; nature <br> exploration website, made for <br> Introduction to Informatics &amp; Computing.
+					</li>
+				</ul>
+			</div>
+			<div>
+				<h4>What you will find here</h4>
+				<ul>
+					<li>
+						<p>
+							Quiet ponds, Japanese gardens, a red-brick clock tower and a rocky seaside path, all photographed by me.
+						</p>
+					</li>
+				</ul>
+			</div>
+			<div class="connect">
+				<h4>Made by</h4>
+				<p class="student">Name: Thinzar Phyo</p>
+				<p class="student">Student ID: 26224575</p>
+			</div>
+		</div>
+		<div>
+			<ul>
+				<li>
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="about.html">About Me</a>
+				</li>
+				<li>
+					<a href="gallery.html">Gallery</a>
+				</li>
+				<li>
+					<a href="contact.html">Contact</a>
+				</li>
+			</ul>
+			<p class="student">
+				&#169; 2026 Thinzar Phyo &middot; Student ID 26224575
+			</p>
+		</div>
+	</div>
+</body>
+</html>

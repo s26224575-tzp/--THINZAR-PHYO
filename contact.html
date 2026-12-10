@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- Personal website by Thinzar Phyo (26224575), built from the free "World Tree Preservation" template -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Contact - Peaceful Paths</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<script>
+		function sendNote() {
+			var name = document.getElementById("fname").value.trim();
+			if (name === "") {
+				alert("Please write your name first.");
+				return false;
+			}
+			alert("Thank you, " + name + "! This is a class project, so the message is not really sent, but I am happy you visited.");
+			return false;
+		}
+	</script>
+</head>
+<body>
+	<div class="header">
+		<div>
+			<a href="index.html" id="logo">Peaceful Paths<span>travel &amp; nature notes</span></a>
+			<div>
+				<a href="gallery.html">See My Photos</a>
+				<ul>
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="about.html">About Me</a>
+					</li>
+					<li>
+						<a href="gallery.html">Gallery</a>
+					</li>
+					<li class="selected">
+						<a href="contact.html">Contact</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="body">
+		<div class="contact">
+			<div>
+				<h2>Contact</h2>
+				<div>
+					<h4>Say Hello</h4>
+					<p>
+						Do you know a quiet garden, a hidden pond or a nice seaside walk that I should visit next? I would love to hear about it.
+					</p>
+					<img src="images/rocky-shore-card.jpg" alt="Rocky shore path">
+				</div>
+			</div>
+			<div>
+				<h2>Recommend A Place</h2>
+				<p>
+					Fill in the form and tell me about your favourite peaceful place.
+				</p>
+				<form action="contact.html" onsubmit="return sendNote()">
+					<label for="fname">Your Name
+						<input type="text" id="fname">
+					</label>
+					<label for="lname">Place Name
+						<input type="text" id="lname">
+					</label>
+					<label for="email">City or Area
+						<input type="text" id="email">
+					</label>
+					<label for="subject">Best Season To Visit
+						<input type="text" id="subject">
+					</label>
+					<label for="message" class="message">Why Do You Like It?</label>
+					<textarea name="message" id="message" cols="30" rows="10"></textarea>
+					<input type="submit" value="Send">
+				</form>
+			</div>
+		</div>
+	</div>
+	<div class="footer">
+		<div>
+			<div>
+				<h4>About this website</h4>
+				<ul>
+					<li>
+						My personal travel &amp; nature <br> exploration website, made for <br> Introduction to Informatics &amp; Computing.
+					</li>
+				</ul>
+			</div>
+			<div>
+				<h4>What you will find here</h4>
+				<ul>
+					<li>
+						<p>
+							Quiet ponds, Japanese gardens, a red-brick clock tower and a rocky seaside path, all photographed by me.
+						</p>
+					</li>
+				</ul>
+			</div>
+			<div class="connect">
+				<h4>Made by</h4>
+				<p class="student">Name: Thinzar Phyo</p>
+				<p class="student">Student ID: 26224575</p>
+			</div>
+		</div>
+		<div>
+			<ul>
+				<li>
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="about.html">About Me</a>
+				</li>
+				<li>
+					<a href="gallery.html">Gallery</a>
+				</li>
+				<li>
+					<a href="contact.html">Contact</a>
+				</li>
+			</ul>
+			<p class="student">
+				&#169; 2026 Thinzar Phyo &middot; Student ID 26224575
+			</p>
+		</div>
+	</div>
+</body>
+</html>
